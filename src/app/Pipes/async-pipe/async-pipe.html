@@ -1,0 +1,32 @@
+<div class="card m-10">
+    <div class="card">
+        <p><strong>No Pipe used - wont work </strong></p>
+        <!-- <ul>
+            @for(items of hardcodedObservable; track items){
+            <li>{{items}}</li>
+            }
+        </ul> -->
+    </div>
+    <div class="card">
+        <p><strong>Async Pipe </strong></p>
+        <ul>
+            @for(items of hardcodedObservable | async; track items){
+            <li>{{items}}</li>
+            }
+        </ul>
+    </div>
+    <div class="card">
+        <p><strong>Async Pipe - timer </strong></p>
+        <ul>
+            <li>{{timer$ | async }}</li>
+        </ul>
+    </div>
+    <div class="card">
+        <p><strong>Async Pipe - JSON </strong></p>
+        <ul>
+            <li *ngFor="let user of Users | async">
+                <pre>{{ user | json }}</pre>
+            </li>
+        </ul>
+    </div>
+</div>

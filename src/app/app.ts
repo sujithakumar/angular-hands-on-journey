@@ -1,5 +1,5 @@
 import { Component, linkedSignal, signal } from '@angular/core';
-import { RouterLink, RouterOutlet } from '@angular/router';
+import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { IfDirective } from './directives/Structural-Directives/if-directive/if-directive';
 import { DataBinding } from './data-binding/data-binding';
 import { ForDirective } from './directives/Structural-Directives/for-directive/for-directive';
@@ -12,7 +12,7 @@ import { LinkedSignals } from './signals/linked-signals/linked-signals';
 
 @Component({
   imports: [
-    RouterOutlet, RouterLink,
+    RouterLink, RouterLinkActive, RouterOutlet
     // IfDirective , 
     // DataBinding, 
     // ForDirective,

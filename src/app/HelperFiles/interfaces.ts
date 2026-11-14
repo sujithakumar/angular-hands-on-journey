@@ -13,3 +13,10 @@ export interface EMPLOYEE {
   age?: number;
 }
 
+
+export interface USERS {
+  user_id?: number;
+   username?: string; 
+   email?: string; 
+   password?: string;
+}

@@ -13,6 +13,12 @@ import { Employee } from './CRUD/employee/employee';
 import { Create } from './CRUD/create/create';
 import { Update } from './CRUD/update/update';
 import { View } from './CRUD/view/view';
+import { Resource } from './Resource-API/resource/resource';
+import { NgClassDirective } from './directives/Attribute-Directives/ng-class-directive/ng-class-directive';
+import { ForDirective } from './directives/Structural-Directives/for-directive/for-directive';
+import { IfDirective } from './directives/Structural-Directives/if-directive/if-directive';
+import { BuiltIn } from './Pipes/built-in/built-in';
+import { AsyncPipe } from './Pipes/async-pipe/async-pipe';
 
 export const routes: Routes = [
 
@@ -24,16 +30,30 @@ export const routes: Routes = [
     { path: 'login', component: User },
     { path: 'binding', component: DataBinding },
     { path: 'signal', component: Signals },
+
     { path: 'NgStyle-directive', component: NgStyleDirective },
-    { path: 'NgSwitch-Directive', component: SwitchDirective },
+    { path: 'NgClass-directive', component: NgClassDirective },
+    { path: 'switchDir', component: SwitchDirective },
+    { path: 'forDir', component: ForDirective },
+    { path: 'ifDir', component: IfDirective },
+
     { path: 'parent-child', component: Parent },
     { path: 'hooks', component: LifecycleHooks },
     { path: 'profile', component: Profile },
     { path: 'ang22', component: Ang22 },
+
     { path: 'crud', component: Employee },
     { path: 'create', component: Create },
     { path: 'update/:id', component: Update },
     { path: 'view/:id', component: View },
+
+    { path: 'resources', component: Resource },
+
+    { path: 'built', component: BuiltIn },
+    { path: 'asynPipe', component: AsyncPipe },
+
+
+
     { path: '**', component: NoPage }
 
 ];

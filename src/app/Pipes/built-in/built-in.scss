@@ -1,0 +1,15 @@
+.container{
+    overflow: hidden;
+    justify-content: space-around;
+
+    .card{
+        padding:15px;
+        margin:10px;
+        width:auto;
+        border:2px solid pink;
+        
+        h3{
+            text-align: center;
+        }
+    }
+}

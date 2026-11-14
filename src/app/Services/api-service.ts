@@ -8,7 +8,7 @@ export class ApiService {
    _http = inject(HttpClient);
    
    getUSers(){
-    let getURL = `${this.API_URL}users`
+    let getURL = `${this.API_URL}users`;
     return this._http.get(getURL);
    }
 

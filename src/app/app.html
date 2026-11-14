@@ -1,74 +1,92 @@
-<div class="container">
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
-        <div class="container-fluid">
-            <a class="navbar-brand fw-bold" routerLink="/">
-                <i class="bi bi-code-slash text-warning me-2"></i>Angular Playground
-            </a>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+  <div class="container-fluid">
 
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
 
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
 
-                    <li class="nav-item">
-                        <a class="nav-link" routerLink="/login" routerLinkActive="active">
-                            Login
-                        </a>
-                    </li>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
 
-                    <li class="nav-item">
-                        <a class="nav-link" routerLink="/binding" routerLinkActive="active">
-                            Data Binding
-                        </a>
-                    </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" id="directiveDropdown" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false" routerLink="/login" routerLinkActive="active"
+            [routerLinkActiveOptions]="{exact: true}">Login</a>
+          <ul class="dropdown-menu" aria-labelledby="directiveDropdown">
+            <li><a class="dropdown-item sub" routerLink="/profile" routerLinkActive="active">Profile</a></li>
+          </ul>
+        </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" routerLink="/signal" routerLinkActive="active">
-                            Signals
-                        </a>
-                    </li>
+         <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" id="directiveDropdown" href="#" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Pipes
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="directiveDropdown">
+            <li><a class="dropdown-item sub" routerLink="/built" routerLinkActive="active">Built-In</a></li>
+            <li><a class="dropdown-item sub" routerLink="/asynPipe" routerLinkActive="active">Async</a></li>
+          </ul>
+        </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" routerLink="/NgStyle-directive" routerLinkActive="active">
-                            Directive
-                        </a>
-                    </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" routerLink="/parent-child" routerLinkActive="active">
-                            Parent
-                        </a>
-                    </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" id="directiveDropdown" href="#" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Component
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="directiveDropdown">
+            <li><a class="dropdown-item sub" routerLink="/binding" routerLinkActive="active">Data Binding</a></li>
+            <li><a class="dropdown-item sub" routerLink="/signal" routerLinkActive="active">Signals</a></li>
+            <li><a class="dropdown-item sub" routerLink="/parent-child" routerLinkActive="active">Parent-Child</a></li>
+            <li><a class="dropdown-item sub" routerLink="/ang22" routerLinkActive="active">Signal based</a></li>
+            <li><a class="dropdown-item sub" routerLink="/hooks" routerLinkActive="active">Hooks</a></li>
+          </ul>
+        </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" routerLink="/ang22" routerLinkActive="active">
-                            Signal based
-                        </a>
-                    </li>
+        <!-- Main Directive Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" id="directiveDropdown" href="#" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Directive
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="directiveDropdown">
 
-                    <li class="nav-item">
-                        <a class="nav-link" routerLink="/hooks" routerLinkActive="active">
-                            Hooks
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" routerLink="/profile" routerLinkActive="active">
-                            Profile
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" routerLink="/crud" routerLinkActive="active">
-                            CRUD
-                        </a>
-                    </li>
+            <!-- Structural Directives Submenu / Section -->
+            <li>
+              <h6 class="dropdown-header">Structural</h6>
+            </li>
+            <li><a class="dropdown-item sub" routerLink="/ifDir" routerLinkActive="active">If</a></li>
+            <li><a class="dropdown-item sub" routerLink="/forDir" routerLinkActive="active">For</a></li>
+            <li><a class="dropdown-item sub" routerLink="/switchDir" routerLinkActive="active">Switch</a></li>
+            <li>
+              <hr class="dropdown-divider">
+            </li>
+            <!-- Attribute Directives Submenu / Section -->
+            <li>
+              <h6 class="dropdown-header">Attribute</h6>
+            </li>
+            <li><a class="dropdown-item sub" routerLink="/NgStyle-directive" routerLinkActive="active">Ng Style</a>
+            </li>
+            <li><a class="dropdown-item sub" routerLink="/NgClass-directive" routerLinkActive="active">Ng Class</a>
+            </li>
 
-                </ul>
-            </div>
-        </div>
-    </nav>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/crud" routerLinkActive="active">HTTP-CRUD</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/resources" routerLinkActive="active">Resources</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class=" justify-content-center align-items-center">
+  <router-outlet></router-outlet>
 </div>
-
-<router-outlet></router-outlet>
