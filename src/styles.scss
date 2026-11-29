@@ -4,8 +4,6 @@
 
 .container {
     @include mixins.default_spacing();
-    border: 4px solid skyblue;
-    border-radius: 10px;
     display: flex;
     justify-content: space-between;
 

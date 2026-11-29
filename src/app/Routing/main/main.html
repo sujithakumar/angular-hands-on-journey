@@ -1,0 +1,48 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                 <li class="nav-item">
+                    <a class="nav-link" fragment="login" [routerLink]="[]" routerLinkActive="active">Login</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" fragment="home" [routerLink]="[]" routerLinkActive="active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" fragment="about" [routerLink]="[]" routerLinkActive="active">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" fragment="contact" [routerLink]="[]" routerLinkActive="active">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" fragment="review" [routerLink]="[]" routerLinkActive="active">Reviews</a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link click"  (click)="navigate()">Click to Login</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+    <app-home id="home"></app-home>
+    <app-about id="about"></app-about>
+    <app-contact id="contact"></app-contact>
+    <app-reviews id="review"></app-reviews>
+</div>
+
+<div class="container" id="login">
+    <app-user></app-user>
+</div>
+
+

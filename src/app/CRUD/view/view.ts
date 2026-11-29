@@ -2,10 +2,10 @@ import { Component, inject, OnInit, signal } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { JsonApiService } from '../json-api-service';
 import { EMPLOYEE } from '../../HelperFiles/interfaces';
-import { CommonModule, JsonPipe } from '@angular/common';
+import { CommonModule } from '@angular/common';
 
 @Component({
-  imports: [CommonModule, JsonPipe],
+  imports: [CommonModule],
   selector: 'app-view',
   styleUrl: './view.scss',
   templateUrl: './view.html',

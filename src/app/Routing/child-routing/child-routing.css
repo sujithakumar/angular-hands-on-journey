@@ -1,0 +1,10 @@
+.border {
+  margin: 10px;
+  border: 10px solid pink !important;
+  border-radius: 5px;
+  padding: 10px !important;
+}
+
+.click {
+  cursor: pointer;
+}/*# sourceMappingURL=child-routing.css.map */

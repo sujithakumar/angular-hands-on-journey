@@ -1,5 +1,5 @@
-import { Component, linkedSignal, signal } from '@angular/core';
-import { RouterLink, RouterOutlet } from '@angular/router';
+import { Component, inject, linkedSignal, signal } from '@angular/core';
+import { Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { IfDirective } from './directives/Structural-Directives/if-directive/if-directive';
 import { DataBinding } from './data-binding/data-binding';
 import { ForDirective } from './directives/Structural-Directives/for-directive/for-directive';
@@ -12,7 +12,7 @@ import { LinkedSignals } from './signals/linked-signals/linked-signals';
 
 @Component({
   imports: [
-    RouterOutlet, RouterLink,
+    RouterLink, RouterLinkActive, RouterOutlet
     // IfDirective , 
     // DataBinding, 
     // ForDirective,
@@ -28,4 +28,26 @@ import { LinkedSignals } from './signals/linked-signals/linked-signals';
 })
 export class App {
   protected readonly title = signal('angular-hands-on-journey');
+
+  _router = inject(Router);
+
+  navigate() {
+
+    // this._router.navigate(['/custom','pure'],{queryParams: {pipe:true}});
+    const pageNumber = 2;
+
+    const displayOnDefault = 'Laptop';
+    this._router.navigate(['/custom', 'pure'],
+      {
+        queryParams:
+        {
+          displayOn: ['mobile', displayOnDefault]
+        }
+      }
+    );
+
+    // const url = `/custom/pure?pipe=true&reLoad=true&pageNumber=${pageNumber}`;
+    // this._router.navigateByUrl(url);
+
+  }
 }

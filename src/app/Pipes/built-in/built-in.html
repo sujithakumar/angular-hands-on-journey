@@ -1,0 +1,120 @@
+<div class="container card">
+
+    <div class="card shadow-sm">
+        <h3><strong class="text-primary align-items-center">String Pipes</strong></h3>
+        <p><strong>Original: </strong>{{testString}}</p>
+        <div class="container">
+            <div class="card shadow-sm">
+                <h5><strong class="text-success align-items-center">Format</strong></h5>
+                <p><strong>uppercase: </strong>{{testString | uppercase}}</p>
+                <p><strong>lowercase: </strong>{{testString | lowercase}}</p>
+                <p><strong>titlecase: </strong>{{testString | titlecase}}</p>
+            </div>
+            <div class="card shadow-sm">
+                <h5><strong class="text-success align-items-center">Slice</strong></h5>
+                <p><strong>slice pipe: slice : 4 =></strong>{{testString | slice : 4 }}</p>
+                <p><strong>slice pipe: slice : 8 :11 =></strong>{{testString | slice : 8 :11}}</p>
+            </div>
+            <div class="card shadow-sm">
+                <h5><strong class="text-success align-items-center">Negative Slice- Reverse</strong></h5>
+                <p><strong>slice pipe: slice : -4 =></strong>{{testString | slice : -4 }}</p>
+                <p><strong>slice pipe: slice : 11: -5 =></strong>{{testString | slice : 11 : -5}}</p>
+            </div>
+        </div>
+
+        <div class="card shadow-sm">
+            <h3><strong class="text-primary align-items-center">Array Pipes</strong></h3>
+            <p><strong>Original: </strong>{{testArr}}</p>
+            <div class="container">
+                <div class="card shadow-sm">
+                    <h5><strong class="text-success align-items-center">Slice</strong></h5>
+                    <p><strong>slice pipe: slice : 4 =></strong>{{testArr | slice : 4 }}</p>
+                    <p><strong>slice pipe: slice : 6 :2 =></strong>{{testArr | slice : 6:8}}</p>
+                </div>
+                <div class="card shadow-sm">
+                    <h5><strong class="text-success align-items-center">Negative Slice- Reverse</strong></h5>
+                    <p><strong>slice pipe: slice : -4 =></strong>{{testArr | slice : -4 }}</p>
+                    <p><strong>slice pipe: slice : 1: -5 =></strong>{{testArr | slice : 1 : -5}}</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card shadow-sm">
+            <h3><strong class="text-primary align-items-center">Json Pipe</strong></h3>
+            <p><strong>Original: </strong>{{testJson}}</p>
+            <div class="container">
+                <div class="card shadow-sm">
+                    <h5><strong class="text-success align-items-center">Normal</strong></h5>
+                    <p>{{testJson | json}}</p>
+                </div>
+                <div class="card shadow-sm">
+                    <h5><strong class="text-success align-items-center">pre</strong></h5>
+                    <pre>{{testJson | json}}</pre>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="card shadow-sm">
+            <h3><strong class="text-primary align-items-center">Date Pipe</strong></h3>
+            <p><strong>Original: </strong>{{currentDate}}</p>
+            <div class="container">
+                <p><strong>date => </strong>{{currentDate | date }}</p>
+                <div class="container shadow-sm">
+
+                    <div class="card">
+                        <p><strong>date : 'short' => </strong>{{currentDate | date : 'short' }}</p>
+                        <p><strong>date : 'shortDate' => </strong>{{currentDate | date : 'shortDate' }}</p>
+                        <p><strong>date : 'shortTime' => </strong>{{currentDate | date : 'shortTime' }}</p>
+                    </div>
+
+                    <div class="card">
+                        <p><strong>date : 'medium' => </strong>{{currentDate | date : 'medium' }}</p>
+                        <p><strong>date : 'mediumDate' => </strong>{{currentDate | date : 'mediumDate' }}</p>
+                        <p><strong>date : 'mediumTime' => </strong>{{currentDate | date : 'mediumTime' }}</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="card shadow-sm">
+            <h3><strong class="text-primary align-items-center">Decimal Pipe</strong></h3>
+            <p><strong>Original: </strong>{{testDecimal}}</p>
+            <div class="container">
+                <div class="card shadow-sm">
+                    <p><strong>Normal=> </strong> {{testDecimal | number}}</p>
+                    <p><strong> 1 value before decimal point, 3 values after decimal point</strong></p>
+                    <p><strong> number : '1.3' => </strong> {{testDecimal | number : '1.3'}}</p>
+                    <p><strong> 2 values (appends 0) before decimal point, 5 values after decimal point</strong></p>
+                    <p><strong>number : '2.5' => </strong> {{testDecimal | number : '2.5'}}</p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="card shadow-sm">
+            <h3><strong class="text-primary align-items-center">Percentage Pipe</strong></h3>
+            <div class="container">
+                <div class="card shadow-sm">
+                    <p><strong>0.025 | percent </strong> {{0.025 | percent}}</p>
+                    <p><strong>0.25 | percent </strong> {{0.25 | percent}}</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card shadow-sm">
+            <h3><strong class="text-primary align-items-center">Currency Pipe</strong></h3>
+            <p><strong>Original: </strong>{{testCurrency}}</p>
+            <div class="container">
+                <div class="card shadow-sm">
+                    <p><strong>Normal => </strong> {{testCurrency | currency}}</p>
+                    <p><strong> currency : 'INR' => </strong> {{testCurrency | currency : 'INR'}}</p>
+                    <p><strong> currency : 'YEN' => </strong> {{testCurrency | currency : 'YEN'}}</p>
+                    <p><strong> currency : 'EUR' => </strong> {{testCurrency | currency : 'EUR'}}</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    

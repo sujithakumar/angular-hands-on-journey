@@ -47,6 +47,8 @@ export class Create {
     let payload: EMPLOYEE = data;
     this.apiService.createEmployee(payload).subscribe(x => {
       this._router.navigateByUrl('/crud');
+
+
     });
   }
 
