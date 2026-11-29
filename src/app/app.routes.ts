@@ -19,6 +19,13 @@ import { ForDirective } from './directives/Structural-Directives/for-directive/f
 import { IfDirective } from './directives/Structural-Directives/if-directive/if-directive';
 import { BuiltIn } from './Pipes/built-in/built-in';
 import { AsyncPipe } from './Pipes/async-pipe/async-pipe';
+import { Custom } from './Pipes/custom/custom';
+import { Main } from './Routing/main/main';
+import { ChildRouting } from './Routing/child-routing/child-routing';
+import { Home } from './Routing/home/home';
+import { About } from './Routing/about/about';
+import { Contact } from './Routing/contact/contact';
+import { Reviews } from './Routing/reviews/reviews';
 
 export const routes: Routes = [
 
@@ -52,7 +59,44 @@ export const routes: Routes = [
     { path: 'built', component: BuiltIn },
     { path: 'asynPipe', component: AsyncPipe },
 
+    { path: 'routing', component: Main },
+    {
+        path: 'child',
+        component: ChildRouting,
+        children: [
+            {
+                path: 'home',
+                component: Home
+            },
+            {
+                path: 'about',
+                component: About
+            },
+            {
+                path: 'contact/:id',
+                component: Contact
+            },
+            {
+                path: 'review/:id/:count',
+                component: Reviews,
+                outlet: 'sidebar'
+            }
+        ]
+    },
 
+
+     {
+        path: 'child/:id/:count',
+        component: ChildRouting,
+        children: [
+            {
+                path: 'about',
+                component: About
+            }
+        ]
+    },
+
+    { path: 'custom/:option', component: Custom },
 
     { path: '**', component: NoPage }
 

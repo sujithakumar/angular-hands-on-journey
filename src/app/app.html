@@ -19,7 +19,7 @@
           </ul>
         </li>
 
-         <li class="nav-item dropdown">
+        <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" id="directiveDropdown" href="#" role="button" data-bs-toggle="dropdown"
             aria-expanded="false">
             Pipes
@@ -27,6 +27,21 @@
           <ul class="dropdown-menu" aria-labelledby="directiveDropdown">
             <li><a class="dropdown-item sub" routerLink="/built" routerLinkActive="active">Built-In</a></li>
             <li><a class="dropdown-item sub" routerLink="/asynPipe" routerLinkActive="active">Async</a></li>
+
+            <li><a class="dropdown-item sub" [routerLink]="['/custom','basic']" routerLinkActive="active">Custom</a>
+            </li>
+            <li><a class="dropdown-item sub" [routerLink]="['/custom','date']" routerLinkActive="active">Custom-Date</a>
+            </li>
+            <li><a class="dropdown-item sub" [routerLink]="['/custom','pure']" routerLinkActive="active">Pure-Impure</a>
+            </li>
+
+            <!-- <li><a style="color:orangered" class="dropdown-item sub" [routerLink]="['/custom','basic']" 
+                [queryParams]={pipe:true}
+                routerLinkActive="active">queryParams</a>
+            </li>
+            <li><a style="color:orangered" class="dropdown-item sub" hef="" (click)="navigate()"
+                routerLinkActive="active">queryParams from TS file</a>
+            </li> -->
           </ul>
         </li>
 
@@ -70,6 +85,25 @@
             <li><a class="dropdown-item sub" routerLink="/NgStyle-directive" routerLinkActive="active">Ng Style</a>
             </li>
             <li><a class="dropdown-item sub" routerLink="/NgClass-directive" routerLinkActive="active">Ng Class</a>
+            </li>
+
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" id="directiveDropdown" href="#" role="button" data-bs-toggle="dropdown"
+            aria-expanded="false">
+            Routing
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="directiveDropdown">
+            <li><a class="dropdown-item sub" [routerLink]="['/custom','basic']" [queryParams]={pipe:true}
+                routerLinkActive="active">QueryParams - Template</a>
+            </li>
+            <li><a class="dropdown-item sub" hef="" (click)="navigate()" routerLinkActive="active">QueryParams - TS</a>
+            </li>
+            <li><a class="dropdown-item sub" [routerLink]="['/routing']" routerLinkActive="active">Fragments</a>
+            </li>
+             <li><a class="dropdown-item sub" [routerLink]="['/child']" routerLinkActive="active">Child Routing</a>
             </li>
 
           </ul>

@@ -1,0 +1,62 @@
+@if(showPureImpureBlock()){
+<div class="main row g-3">
+    <div class="col-md-6">
+        <div class="card p-3">
+            <h5>Pure Pipe</h5>
+            <p>Initail Array : {{arrayFromComp_Pure}}</p>
+            <button class="btn btn-success" (click)="pushValFromComponent()">Click to Add data</button>
+            <p>With Pipe: {{arrayFromComp_Pure | pure }} </p>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card p-3">
+            <h5>Impure Pipe</h5>
+            <p>Initail Array : {{arrayFromComp_ImPure}}</p>
+            <button class="btn btn-danger" (click)="pushValFromComponent()">Click to Add data</button>
+            <p>With Pipe: {{arrayFromComp_ImPure | impure}} </p>
+        </div>
+    </div>
+</div>
+}@else if(showDateBlock()){
+<div class="main row g-3">
+    <div class="col-md-6">
+        <div class="card p-3">
+            <h5>Built-in Date pipes</h5>
+            <p><strong>date => </strong>{{currentDate | date }}</p>
+            <p><strong>date : 'short' => </strong>{{currentDate | date : 'short' }}</p>
+            <p><strong>date : 'shortDate' => </strong>{{currentDate | date : 'shortDate' }}</p>
+            <p><strong>date : 'shortTime' => </strong>{{currentDate | date : 'shortTime' }}</p>
+            <p><strong>date : 'medium' => </strong>{{currentDate | date : 'medium' }}</p>
+            <p><strong>date : 'mediumDate' => </strong>{{currentDate | date : 'mediumDate' }}</p>
+            <p><strong>date : 'mediumTime' => </strong>{{currentDate | date : 'mediumTime' }}</p>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card p-3">
+            <h5>Customized Date </h5>
+            <p><strong> customDate : 'MMM-yyyy' => </strong>{{currentDate | customDate : 'MMM-yyyy' }}</p>
+            <p><strong> customDate : 'MM-yyyy' => </strong>{{currentDate | customDate : 'MM-yyyy' }}</p>
+            <p><strong> customDate : 'MM-yy' => </strong>{{currentDate | customDate : 'MM-yy' }}</p>
+        </div>
+    </div>
+</div>
+}@else if(showbasicBlock()){
+<div class="main row g-3">
+    <div class="col-md-6">
+        <div class="card p-3">
+            <h5>Mobile Number returned from backend</h5>
+            <p>{{mobileNumber}}</p>
+            <h5>Mobile Number Modified</h5>
+            <p>{{mobileNumber | custom }}</p>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card p-3">
+            <h5>Mobile Number returned from backend</h5>
+            <p>{{mobileNull}}</p>
+            <h5>Mobile Number is Null/undefined/empty</h5>
+            <p>{{mobileNull | custom }}</p>
+        </div>
+    </div>
+</div>
+}

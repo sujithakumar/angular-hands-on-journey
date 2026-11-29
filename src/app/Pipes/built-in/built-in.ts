@@ -26,4 +26,5 @@ export class BuiltIn {
   testCurrency = 2009.35;
 
   testPercent = 0.025;
+  
 }
