@@ -30,7 +30,7 @@ export class ChildRouting {
 
     this._router.navigate([
       '/child',
-      { outlets: { sidebar: ['review', 2, 5] } }
+      { outlets: { sidebar: ['/review', 2, 5] } }
     ]);
 
   }

@@ -27,6 +27,7 @@ import { About } from './Routing/about/about';
 import { Contact } from './Routing/contact/contact';
 import { Reviews } from './Routing/reviews/reviews';
 
+
 export const routes: Routes = [
 
     { path: '', component: User }, //usually home or loginpage
@@ -60,32 +61,22 @@ export const routes: Routes = [
     { path: 'asynPipe', component: AsyncPipe },
 
     { path: 'routing', component: Main },
+
+    //lazy loading 
     {
         path: 'child',
-        component: ChildRouting,
-        children: [
-            {
-                path: 'home',
-                component: Home
-            },
-            {
-                path: 'about',
-                component: About
-            },
-            {
-                path: 'contact/:id',
-                component: Contact
-            },
-            {
-                path: 'review/:id/:count',
-                component: Reviews,
-                outlet: 'sidebar'
-            }
-        ]
+        loadComponent: () => import('./Routing/child-routing/child-routing').then(m => m.ChildRouting),
+        loadChildren: () => import('./Routing/routing.routes').then(m => m.ROUTING_CHILDREN)
+    },
+
+    {
+        path: 'rxjs',
+        loadComponent: () => import('./RxJS/rxjs-home/rxjs-home').then(m => m.RxjsHome),
+        loadChildren: () => import('./RxJS/rxjs.routes').then(m => m.RXJS_ROUTES)
     },
 
 
-     {
+    {
         path: 'child/:id/:count',
         component: ChildRouting,
         children: [

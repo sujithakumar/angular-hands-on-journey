@@ -1,0 +1,54 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark py-1 border-bottom border-secondary-subtle shadow-sm">
+    <div class="container">
+
+        <button class="navbar-toggler py-1 px-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                <li class="nav-item">
+                    <a class="nav-link py-1 px-2 small" [routerLink]="['/rxjs/operators']"
+                        routerLinkActive="active fw-semibold text-white">
+                        Creation
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link py-1 px-2 small" [routerLink]="['/rxjs/ajax']"
+                        routerLinkActive="active fw-semibold text-white">
+                        Ajax
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link py-1 px-2 small" [routerLink]="['/rxjs/time']"
+                        routerLinkActive="active fw-semibold text-white">
+                        Time Based
+                    </a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link py-1 px-2 small" [routerLink]="['/rxjs/mtf']"
+                        routerLinkActive="active fw-semibold text-white">
+                        PipeTapFilterTake
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link py-1 px-2 small" [routerLink]="['/rxjs/map']"
+                        routerLinkActive="active fw-semibold text-white">
+                        Map
+                    </a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link py-1 px-2 small" [routerLink]="['/rxjs/empty']"
+                        routerLinkActive="active fw-semibold text-white">
+                       Empty
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class=" py-4">
+    <router-outlet></router-outlet>
+</main>

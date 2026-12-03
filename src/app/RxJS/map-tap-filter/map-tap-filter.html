@@ -1,0 +1,75 @@
+<div class="container">
+    <button class="btn btn-light btn-md text-primary px-3 py-2 rounded-2 fw-bold shadow-sm" (click)="TestTap()"> TAP
+    </button>
+    <button class="btn btn-light btn-md text-success px-3 py-2 rounded-2 fw-bold shadow-sm" (click)="TestMap()"> MAP
+    </button>
+    <button class="btn btn-light btn-md text-success px-3 py-2 rounded-2 fw-bold shadow-sm" (click)="TestFilter()">
+        FILTER
+    </button>
+    <button class="btn btn-light btn-md text-success px-3 py-2 rounded-2 fw-bold shadow-sm" (click)="TestTake()">
+        Take
+    </button>
+
+</div>
+<hr>
+<h3>Dummy Source</h3>
+<div class="container">
+    <div>
+        <h4>TAP operator</h4>
+        <ul>
+            <li>
+                <h3> {{tapOut}} </h3>
+            </li>
+        </ul>
+    </div>
+    <div>
+        <h4>MAP operator</h4>
+        <ul>
+            <li>
+                {{mapOut}}
+            </li>
+        </ul>
+    </div>
+    <div>
+        <h4>Filter operator</h4>
+        <p>
+            {{ filteredresult}}
+        </p>
+
+
+    </div>
+</div>
+<hr>
+<h3>Typicode Source</h3>
+<div class="container">
+    <div>
+        <h4>TAP operator</h4>
+        <ul>
+            @for( item of users; track item){
+            <li>
+                {{ item.name}}
+            </li>
+            }
+
+        </ul>
+    </div>
+    <div>
+        <h4>MAP operator</h4>
+        <ul>
+            @for( item of userNames; track item){
+            <li>
+                {{ item?.name}}
+            </li>
+            }
+
+        </ul>
+    </div>
+    <div>
+        <h4>Take operator</h4>
+        @for( item of takenItems; track item){
+        <p>
+            {{ item}}
+        </p>
+        }
+    </div>
+</div>

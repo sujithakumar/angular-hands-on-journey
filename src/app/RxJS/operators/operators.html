@@ -1,0 +1,30 @@
+<div class="container">
+    <button class="btn btn-light btn-md text-primary px-3 py-2 rounded-2 fw-bold shadow-sm" (click)="generateOf()"> Of
+    </button>
+    <button class="btn btn-light btn-md text-warning px-3 py-2 rounded-2 fw-bold shadow-sm" (click)="generateFrom()">
+        From
+    </button>
+    <button class="btn btn-light btn-md text-danger px-3 py-2 rounded-2 fw-bold shadow-sm" (click)="generateRange()">
+        Range
+    </button>
+</div>
+<div class="container">
+    <div>
+        <h4>Of operator</h4>
+        <ul>
+            <li *ngFor="let item of items$ | async">{{ item }}</li>
+        </ul>
+    </div>
+    <div>
+        <h4>from operator</h4>
+        <ul>
+            <li *ngFor="let item of fromItems$ | async">{{ item }}</li>
+        </ul>
+    </div>
+    <div>
+        <h4>Range operator</h4>
+        <ul>
+            <li *ngFor="let item of rangeItems$ | async">{{ item }}</li>
+        </ul>
+    </div>
+</div>

@@ -1,0 +1,13 @@
+<div class="container">
+     <button class="btn btn-light btn-md text-primary px-3 py-2 rounded-2 fw-bold shadow-sm" (click)="generatePosts()">
+        AJAX
+    </button>
+</div>
+<div class="container">
+      <div>
+        <h4>AJAX operator</h4>
+        <ul>
+            <li *ngFor="let item of posts ">{{ item.name }}</li>
+        </ul>
+    </div>
+</div>

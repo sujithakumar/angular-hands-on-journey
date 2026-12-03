@@ -7,7 +7,7 @@ import { ActivatedRoute, Router, RouterLink, RouterLinkActive, RouterOutlet } fr
 import { User } from '../../user/user';
 
 @Component({
-  imports: [About, Home, Contact, Reviews, RouterLink, RouterLinkActive, RouterOutlet, User],
+  imports: [About, Home, Contact, Reviews, RouterLink, RouterLinkActive, User],
   selector: 'app-main',
   styleUrl: './main.scss',
   templateUrl: './main.html',
