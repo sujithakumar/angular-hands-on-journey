@@ -1,0 +1,49 @@
+<div class="container">
+    <button class="btn btn-light btn-md text-primary px-3 py-2 rounded-2 fw-bold shadow-sm"
+        (click)="generateObservables()">
+        Observables
+    </button>
+    <button class="btn btn-light btn-md text-success px-3 py-2 rounded-2 fw-bold shadow-sm"
+        (click)="startSubscription()"> Start Subscription
+    </button>
+    <button class="btn btn-light btn-md text-danger px-3 py-2 rounded-2 fw-bold shadow-sm" (click)="stopSubscription()">
+        Stop Subscription
+    </button>
+</div>
+
+<div class="container center">
+    <h4>
+        Check console
+    </h4>
+</div>
+
+<hr>
+
+<div class="container card">
+    <div>
+        <button class="btn btn-primary" (click)="generateHotCold()"> Generate</button>
+    </div>
+    <div>
+        <h4>Hot Observable</h4>
+        <button class="btn btn-light btn-md text-danger px-3 py-2 rounded-2 fw-bold shadow-sm" (click)="getHotObs()">
+            Hot Subscription 1
+        </button>
+        <button class="btn btn-light btn-md text-danger px-3 py-2 rounded-2 fw-bold shadow-sm" (click)="getHotObs()">
+            Hot Subscription 2
+        </button>
+        <div>
+            <strong>{{hotResult}}</strong>
+        </div>
+    </div>
+    <div>
+        <h4>Cold Observable</h4>
+        <button class="btn btn-light btn-md text-danger px-3 py-2 rounded-2 fw-bold shadow-sm" (click)="getColdObs()">
+            Cold Subscription 1
+        </button>
+        <button class="btn btn-light btn-md text-danger px-3 py-2 rounded-2 fw-bold shadow-sm" (click)="getColdObs()">
+            Cold Subscription 2
+        </button>
+        <div>
+            <strong>{{coldResult}}</strong>
+        </div>
+    </div>

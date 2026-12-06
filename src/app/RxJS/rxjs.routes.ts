@@ -6,6 +6,10 @@ import { TimeBased } from "./time-based/time-based";
 import { Empty } from "./empty/empty";
 import { MapTapFilter } from "./map-tap-filter/map-tap-filter";
 import { Maps } from "./maps/maps";
+import { Filters } from "./filters/filters";
+import { Observables } from "./observables/observables";
+import { Subjects } from "./subjects/subjects";
+import { SimpleSubject } from "./simple-subject/simple-subject";
 
 
 export const RXJS_ROUTES: Routes = [
@@ -13,7 +17,7 @@ export const RXJS_ROUTES: Routes = [
         path: 'operators',
         component: Operators
     },
-     {
+    {
         path: 'ajax',
         component: AjaxOperations
     },
@@ -32,6 +36,18 @@ export const RXJS_ROUTES: Routes = [
     {
         path: 'map',
         component: Maps
+    },
+    {
+        path: 'filter',
+        component: Filters
+    },
+     {
+        path: 'obs',
+        component: Observables
+    },
+     {
+        path: 'sub',
+        component: Subjects
     },
 
 ]

@@ -1,0 +1,35 @@
+<div class="container py-3 d-flex flex-wrap gap-2">
+    <button type="button" class="btn btn-light btn-lg text-primary px-3 py-2 rounded-2 fw-bold shadow-sm"
+        (click)="generateSubject()">
+        <strong>Subject</strong>
+    </button>
+    <button type="button" class="btn btn-light btn-lg text-success px-3 py-2 rounded-2 fw-bold shadow-sm"
+        (click)="generateBehviorSubject()">
+        <strong>Behavior Subject</strong>
+    </button>
+     <button type="button" class="btn btn-light btn-lg text-primary px-3 py-2 rounded-2 fw-bold shadow-sm"
+        (click)="generateReplaySubject()">
+        <strong>Replay Subject</strong>
+    </button>
+     <button type="button" class="btn btn-light btn-lg text-success px-3 py-2 rounded-2 fw-bold shadow-sm"
+        (click)="generateAsyncSubject()">
+        <strong>Async Subject</strong>
+    </button>
+
+    <button type="button" class="btn btn-light btn-lg text-danger px-3 py-2 rounded-2 fw-bold shadow-sm"
+        (click)="resetAll()">
+        <strong>Reset</strong>
+    </button>
+</div>
+
+<div class="container py-2 text-center">
+    <h4>MODE : =&gt; <strong>{{ mode }}</strong></h4>
+
+    <h5>Emitted Value: <strong>{{ emittedValue }}</strong></h5>
+</div>
+
+<div class="container py-3 d-flex flex-wrap gap-3">
+    <app-subcomp1 [mode]="mode"></app-subcomp1>
+    <app-subcomp2 [mode]="mode"></app-subcomp2>
+    <app-subcomp3 [mode]="mode"></app-subcomp3>
+</div>

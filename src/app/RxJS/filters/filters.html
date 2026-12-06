@@ -1,0 +1,23 @@
+<div class="container card">
+    <div class="container card">
+        <h3>Original Data</h3>
+        <div class="container">
+            <p *ngFor="let x of initialValue">{{x}}</p>
+        </div>
+    </div>
+    <div class="container">
+        <button class="btn btn-primary" (click)="filter()">Filter(>6)</button>
+        <button class="btn btn-primary" (click)="skip()">Skip(5)</button>
+        <button class="btn btn-primary" (click)="take()">Take(5)</button>
+        <button class="btn btn-primary" (click)="takeLast()">Take Last(5)</button>
+        <button class="btn btn-primary" (click)="takeWhile()">Take While()</button>
+        <button class="btn btn-primary" (click)="first()">First(>5)</button>
+        <button class="btn btn-primary" (click)="last()">Last(>5)</button>
+    </div>
+    <div class="container card">
+        <h3>Result</h3>
+        <div class="container">
+            <p *ngFor="let x of results">{{x}}</p>
+        </div>
+    </div>
+</div>
