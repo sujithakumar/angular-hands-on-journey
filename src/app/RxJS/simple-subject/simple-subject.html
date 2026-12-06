@@ -1,0 +1,66 @@
+<section class="experiment-shell">
+    <h2>RxJS Subject Experiment (10, 20, 30 &rarr; Late Subscriber 2)</h2>
+
+    <div class="subject-tabs">
+        <button type="button" [class.active]="selectedKind() === 'Subject'" (click)="selectKind('Subject')">
+            Subject
+        </button>
+        <button type="button" [class.active]="selectedKind() === 'BehaviorSubject'"
+            (click)="selectKind('BehaviorSubject')">
+            BehaviorSubject (seed: 0)
+        </button>
+        <button type="button" [class.active]="selectedKind() === 'ReplaySubject'" (click)="selectKind('ReplaySubject')">
+            ReplaySubject (buffer: 2)
+        </button>
+        <button type="button" [class.active]="selectedKind() === 'AsyncSubject'" (click)="selectKind('AsyncSubject')">
+            AsyncSubject
+        </button>
+    </div>
+
+    <div class="controls">
+        <button type="button" class="primary" (click)="runExperiment()">
+            Run 10, 20, 30 + Late Sub 2
+        </button>
+        <button type="button" (click)="emitNext(40)">
+            Emit 40
+        </button>
+        <button type="button" (click)="completeStream()">
+            Complete Subject
+        </button>
+        <button type="button" (click)="resetExperiment()">
+            Reset
+        </button>
+    </div>
+
+    <p class="status">
+        <strong>Active:</strong> {{ selectedKind() }} &mdash; {{ statusMessage() }}
+    </p>
+
+    <div class="observers-grid">
+        <div class="observer-card">
+            <h3>Subscriber 1 (Subscribed Before 10, 20, 30)</h3>
+            @if (sub1Logs().length === 0) {
+            <p class="empty">No events received yet.</p>
+            } @else {
+            <ul>
+                @for (entry of sub1Logs(); track $index) {
+                <li>{{ entry }}</li>
+                }
+            </ul>
+            }
+        </div>
+
+        <div class="observer-card">
+            <h3>Subscriber 2 (Subscribed After 10, 20, 30)</h3>
+            @if (sub2Logs().length === 0) {
+            <p class="empty">No events received yet.</p>
+            } @else {
+            <ul>
+                @for (entry of sub2Logs(); track $index) {
+                <li>{{ entry }}</li>
+                }
+            </ul>
+            }
+        </div>
+    </div>
+</section>

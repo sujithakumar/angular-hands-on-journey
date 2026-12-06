@@ -1,0 +1,12 @@
+.subject-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 0.75rem 1.75rem rgba(15, 23, 42, 0.12) !important;
+    }
+
+    &__header {
+        background: linear-gradient(135deg, #4f46e5 0%, #0ea5e9 100%);
+    }
+}

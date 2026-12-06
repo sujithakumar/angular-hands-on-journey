@@ -1,0 +1,24 @@
+<div class="card subject-card shadow border-0 rounded-4 h-100 overflow-hidden">
+  <div
+    class="card-header subject-card__header d-flex justify-content-between align-items-center px-4 py-3 text-white fw-semibold">
+    <span>Component 3</span>
+  </div>
+
+  <div class="card-body p-4 d-flex flex-column justify-content-between gap-3 bg-white">
+    <div class="p-3 rounded-3 bg-primary-subtle bg-opacity-50">
+      <div class="text-uppercase small fw-semibold text-primary mb-1">Mode</div>
+      <div class="fs-5 fw-bold text-dark">{{ mode() }}</div>
+    </div>
+
+    <button type="button" class="btn btn-primary btn-lg w-100 rounded-3 fw-semibold shadow-sm" (click)="onSubscribe()">
+      Subscribe
+    </button>
+
+    <div class="p-3 rounded-3 bg-success-subtle bg-opacity-50 d-flex justify-content-between align-items-center">
+      <span class="fw-semibold text-success-emphasis">Subscription value</span>
+      <span class="badge text-bg-success fs-6 px-3 py-2 rounded-pill" *ngFor='let val of value()'>{{val}}</span>
+      <span class="fw-semibold text-success-emphasis">Final value</span>
+      <span class="badge text-bg-success fs-6 px-3 py-2 rounded-pill">{{finalValue()}}</span>
+    </div>
+  </div>
+</div>
