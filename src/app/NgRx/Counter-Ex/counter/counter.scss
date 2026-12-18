@@ -1,0 +1,16 @@
+.container {
+    justify-content: center;
+    strong{
+        color: orangered;
+    }
+}
+
+.child {
+    // justify-content: space-between !important;
+    width: 100%;
+
+    .card {
+        margin : 10px;
+        padding: 20px;
+    }
+}

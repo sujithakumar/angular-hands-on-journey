@@ -15,11 +15,13 @@ import { SimpleSubject } from "./simple-subject/simple-subject";
 export const RXJS_ROUTES: Routes = [
     {
         path: 'operators',
-        component: Operators
+        component: Operators,
+        title:'RxJs-Operators'
     },
     {
         path: 'ajax',
-        component: AjaxOperations
+        component: AjaxOperations,
+        title:'RxJs-Ajax'
     },
     {
         path: 'time',

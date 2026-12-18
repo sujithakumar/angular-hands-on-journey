@@ -42,5 +42,23 @@
       "email": "navvv@gmail.com",
       "age": 40
     }
+  ],
+  "TODOS": [
+    {
+      "id": 1,
+      "title": "EAT"
+    },
+    {
+      "id": 2,
+      "title": "Drink Water"
+    },
+    {
+      "title": "Study angular",
+      "id": 4
+    },
+    {
+      "title": " wake up early",
+      "id": 5
+    }
   ]
 }

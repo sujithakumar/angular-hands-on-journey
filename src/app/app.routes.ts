@@ -68,11 +68,16 @@ export const routes: Routes = [
         loadComponent: () => import('./Routing/child-routing/child-routing').then(m => m.ChildRouting),
         loadChildren: () => import('./Routing/routing.routes').then(m => m.ROUTING_CHILDREN)
     },
-
     {
         path: 'rxjs',
         loadComponent: () => import('./RxJS/rxjs-home/rxjs-home').then(m => m.RxjsHome),
         loadChildren: () => import('./RxJS/rxjs.routes').then(m => m.RXJS_ROUTES)
+    },
+
+    {
+        path: 'ngrx',
+        loadComponent: () => import('./NgRx/ngrx-home/ngrx-home').then(m => m.NgrxHome),
+        loadChildren: () => import('./NgRx/ngrx.route').then(m => m.NgRX_ROUTES)
     },
 
 
