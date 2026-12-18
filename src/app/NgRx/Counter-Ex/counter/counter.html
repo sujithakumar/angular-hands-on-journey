@@ -1,0 +1,32 @@
+<div class="container text-center">
+    <section>
+        <h4>Counter value</h4>
+        <h5><strong>{{counter()}}</strong></h5>
+    </section>
+</div>
+
+<div class="container">
+    <div>
+        <button class="btn btn-primary" (click)="increment()">Increment</button>
+    </div>
+    <div>
+        <button class="btn btn-warning" (click)="decrement()">Decrement</button>
+    </div>
+    <div>
+        <button class="btn btn-danger" (click)="reset()">Reset</button>
+    </div>
+</div>
+ 
+<div class="container  text-center">
+    <div class="card">
+        <app-custom-counter></app-custom-counter>
+    </div>
+</div>
+<div class="container child">
+    <div class="card">
+        <app-admin></app-admin>
+    </div>
+     <div class="card">
+        <app-user></app-user>
+    </div>
+</div>
